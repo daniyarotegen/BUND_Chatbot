@@ -1,0 +1,13 @@
+Python 3.13.5
+ollama version is 0.14.0
+NVIDIA-SMI 591.44
+Driver Version: 591.44
+CUDA Version: 13.1
+NVIDIA GeForce RTX 5070
+NAME                          ID              SIZE      MODIFIED
+qwen2.5:7b-instruct-q8_0      2d9500c94841    8.1 GB    8 days ago
+qwen2.5:7b-instruct-q5_K_M    a1040ddd2b49    5.4 GB    8 days ago
+qwen2.5:7b-instruct-q3_K_M    29492a928341    3.8 GB    8 days ago
+bge-m3:latest                 790764642607    1.2 GB    4 months ago
+qwen2.5:7b-instruct           845dbda0ea48    4.7 GB    4 months ago
+mistral:latest                3944fe81ec14    4.1 GB    8 months ago

@@ -1,0 +1,3 @@
+Saved 5654 chunks
+Saved index to C:\Users\Daniyar\PycharmProjects\TYP_v2.1\out\vectors.faiss in 385.93s
+Kept 5652 / 5654 chunks. Bad: 2.
