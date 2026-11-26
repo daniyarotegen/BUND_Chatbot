@@ -1,5 +1,9 @@
 # Workshop Planning Chatbot for BUND Leipzig
 
+> **TL;DR** — Third Year Project (BSc Computer Science, Lancaster University Leipzig). A fully offline retrieval-augmented chatbot built for BUND Leipzig (environmental NGO). It ingests the organisation's existing workshop documents (PDF, DOCX, ODT, XLSX), chunks and embeds them with `bge-m3` into a FAISS index, and generates new structured workshop plans in German with Qwen2.5-7B via Ollama or vLLM. Includes an evaluation harness comparing three generation modes on latency and on grounding against the source corpus, plus vLLM serving variants (chunked prefill, speculative decoding).
+>
+> **Stack:** Python · FAISS · Ollama · vLLM · OpenAI-compatible API · local GPU (RTX 5070)
+
 This chatbot automates workshop planning. Give it your existing workshop documents, it extracts information from them, and it will use them to create a new workshop plan completely offline.
 
 ---
